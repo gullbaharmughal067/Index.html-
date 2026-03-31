@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Al Fajar School System</title>
+    <style>
+        body { font-family: Arial; text-align: center; background-color: #f4f4f4; margin: 0; padding: 0; }
+        .header { background-color: #004d40; color: white; padding: 20px; }
+        .main-img { width: 150px; height: 150px; border-radius: 50%; border: 5px solid #004d40; margin-top: 20px; }
+        .card { background: white; margin: 20px; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .btn { display: block; background: #004d40; color: white; padding: 15px; margin: 10px; text-decoration: none; border-radius: 5px; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Al Fajar Schooling System</h1>
+        <p>تعلیم، تربیت اور نظم و ضبط</p>
+    </div>
+
+    <img src="https://via.placeholder.com/150" class="main-img" alt="Principal Photo">
+    
+    <h2>پرنسپل میسج پینل</h2>
+
+    <div class="card">
+        <h3>انتظامی امور (Admin Panel)</h3>
+        <a href="#" class="btn">بچوں کی حاضری دیکھیں</a>
+        <a href="#" class="btn">ٹیچرز مانیٹرنگ</a>
+        <a href="#" class="btn">گیٹ کیمرہ (Live)</a>
+    </div>
+
+</body>
+</html>
